@@ -1,0 +1,13 @@
+train: /home/tirtaajin/TA_FPGA/Step2_Golden_model/dataset/images/test
+val: /home/tirtaajin/TA_FPGA/Step2_Golden_model/dataset/images/val
+test: /home/tirtaajin/TA_FPGA/Step2_Golden_model/dataset/images/val
+
+nc: 2
+names: ['MATENG', 'MENTAH']
+
+roboflow:
+  workspace: ducks-workspace-rifbm
+  project: project-skc-tomat-mentah-dan-matang-ybz6w
+  version: 2
+  license: CC BY 4.0
+  url: https://app.roboflow.com/ducks-workspace-rifbm/project-skc-tomat-mentah-dan-matang-ybz6w/2

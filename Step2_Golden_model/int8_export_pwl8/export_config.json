@@ -1,0 +1,18 @@
+{
+ "cfg": "act=pwl,pwl=8,pre_bits=8,detect_out=int16",
+ "resolved_cfg": {
+  "act": "pwl",
+  "pwl": 8,
+  "pre_bits": 8,
+  "mbits": 16,
+  "concat": "unify",
+  "detect_out": "int16",
+  "det_bits": 8,
+  "det_scale": "tensor"
+ },
+ "pct": 100.0,
+ "n_calib": 100,
+ "imgsz": 320,
+ "nc": 2,
+ "npz": "fused_params.npz"
+}

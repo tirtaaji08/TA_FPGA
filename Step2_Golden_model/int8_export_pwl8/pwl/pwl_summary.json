@@ -1,0 +1,22 @@
+{
+ "frac_bits": 11,
+ "a_bits_signed": 14,
+ "c_bits_signed": 18,
+ "layers": 57,
+ "layers_exact": 57,
+ "entries_mismatch": 0,
+ "max_abs_A": 6996,
+ "max_abs_C": 67668,
+ "segments": 8,
+ "breaks": [
+  -8.0,
+  -4.0625,
+  -1.375,
+  -0.625,
+  0.0,
+  0.625,
+  1.375,
+  4.0625,
+  8.0
+ ]
+}

@@ -1,0 +1,12 @@
+# Abaikan folder virtual environment
+venv/
+.venv/
+env/
+.env/
+
+# Abaikan file cache Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.python/

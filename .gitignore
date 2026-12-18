@@ -10,3 +10,25 @@ __pycache__/
 *.pyo
 *.pyd
 .python/
+
+# Folder kerja sementara Vivado
+TA_proj/
+*.xpr
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.gen/
+*.srcs/
+.Xil/
+
+# File log dan jurnal
+*.jou
+*.log
+*.str
+
+# Abaikan semua hasil generate IP kecuali file konfigurasi .xci
+ip/**/*
+!ip/**/
+!ip/**/*.xci
